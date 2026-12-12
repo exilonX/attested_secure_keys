@@ -73,7 +73,7 @@ android {
 dependencies {
     // Official Jetpack biometric prompt (BiometricPrompt.CryptoObject) — the only
     // way to gate a Keystore signing operation behind the system biometric UI.
-    implementation("androidx.biometric:biometric:1.1.0")
+    implementation("androidx.biometric:biometric:1.4.0")
     testImplementation("org.jetbrains.kotlin:kotlin-test")
     testImplementation("org.mockito:mockito-core:5.23.0")
 }
